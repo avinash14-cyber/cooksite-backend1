@@ -17,3 +17,14 @@ server.use(middleWare)
 server.use(route)
 // create a port
 const PORT=process.env.PORT || 3000
+
+// start server
+server.listen(PORT,()=>{
+  console.log("Server running in port",PORT);
+  
+})
+// start server
+server.listen(PORT,()=>{
+  console.log("Server running in port",PORT);
+  
+})
