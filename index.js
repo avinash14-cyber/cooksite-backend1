@@ -23,8 +23,3 @@ server.listen(PORT,()=>{
   console.log("Server running in port",PORT);
   
 })
-// start server
-server.listen(PORT,()=>{
-  console.log("Server running in port",PORT);
-  
-})
